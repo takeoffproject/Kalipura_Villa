@@ -1,0 +1,349 @@
+/*
+====================================
+File: assets/css/style.css
+====================================
+*/
+
+body {
+  font-family: 'Montserrat', sans-serif;
+  color: #333;
+}
+
+/* ================= HERO ================= */
+.hero-section {
+  height: 100vh;
+  background: linear-gradient(rgba(0, 0, 0, 0.4),
+      rgba(0, 0, 0, 0.4)),
+    url('../image/Kalipura-Villa-kolam-renang.png') center/cover no-repeat;
+}
+
+.hero-title {
+  font-family: 'Playfair Display', serif;
+  font-size: 3rem;
+  color: #fff;
+}
+
+.hero-subtitle {
+  color: #eaeaea;
+  font-weight: 300;
+}
+
+/* ================= SECTION TITLE ================= */
+.section-title,
+.about-title {
+  font-family: 'Playfair Display', serif;
+  font-weight: 400;
+  font-size: 38pt;
+  margin-bottom: 200px;
+}
+
+/* ================= ABOUT ================= */
+.about-kempinski {
+  text-align: center;
+  padding: 20vh 0;
+}
+
+@media (min-width: 992px) {
+  .about-kempinski {
+    text-align: left;
+  }
+}
+
+.about-description {
+  font-size: 1rem;
+  line-height: 1.9;
+  color: #555;
+}
+
+.about-btn {
+  padding: 12px 36px;
+  letter-spacing: 1px;
+  font-size: 0.85rem;
+}
+
+.about-contact li {
+  font-size: 0.95rem;
+  color: #666;
+}
+
+.about-logo {
+  background-image: url("../image/logo-kalipura.jpg");
+  height: 100px;
+  width: 100px;
+  background-repeat: no-repeat;
+  background-size: contain;
+  border-radius: 100%;
+  margin-bottom: 20vh;
+}
+
+@media (max-width: 992px) {
+  .about-logo {
+    display: none;
+  }
+}
+
+.vertical-divider {
+  width: 1px;
+  height: 200px;
+  background: #e0e0e0;
+}
+
+/* ================= NAVBAR ================= */
+.navbar-custom {
+  background: transparent;
+  transition: all 0.4s ease;
+}
+
+.navbar-custom .nav-link,
+.navbar-custom .navbar-brand {
+  color: #fff;
+  font-family: 'Playfair Display', serif;
+  font-weight: 800;
+}
+
+.navbar-scrolled {
+  background: #ffffff;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+  animation: slideDown 0.4s ease forwards;
+}
+
+.navbar-scrolled .nav-link,
+.navbar-scrolled .navbar-brand {
+  color: #333;
+}
+
+@keyframes slideDown {
+  from {
+    transform: translateY(-100%);
+  }
+  to {
+    transform: translateY(0);
+  }
+}
+
+/* ================= NAVBAR MOBILE ================= */
+@media (max-width: 991px) {
+  .navbar-collapse {
+    background: #ffffff;
+    padding: 1rem 1.25rem;
+  }
+
+  .navbar-nav .nav-item {
+    border-bottom: 1px solid rgba(0, 0, 0, 0.08);
+  }
+
+  .navbar-nav .nav-link {
+    color: #333 !important;
+    padding: 0.9rem 0;
+    font-weight: 500;
+  }
+}
+
+/* ================= SCROLL DOWN ================= */
+.scroll-down {
+  position: absolute;
+  bottom: 30px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 32px;
+  height: 32px;
+  border: 1px solid rgba(255, 255, 255, 0.7);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.scroll-down span {
+  width: 8px;
+  height: 8px;
+  border-right: 1.5px solid #fff;
+  border-bottom: 1.5px solid #fff;
+  transform: rotate(45deg);
+  animation: arrowBounce 1.8s infinite;
+}
+
+@keyframes arrowBounce {
+  0% {
+    transform: rotate(45deg) translate(0, 0);
+  }
+  50% {
+    transform: rotate(45deg) translate(4px, 4px);
+  }
+  100% {
+    transform: rotate(45deg) translate(0, 0);
+  }
+}
+
+
+
+/*================ slider ==================*/
+.slider-track.no-transition {
+  transition: none !important;
+}
+
+.slider-wrapper {
+  overflow: hidden;
+}
+
+.slider-track {
+  display: flex;
+  transition: transform 0.5s ease-in-out;
+}
+
+.slider-card {
+  flex: 0 0 33.333%;
+  padding: 0 10px;
+}
+
+.card img {
+  height: 200px;
+  object-fit: cover;
+}
+
+/* Arrow Button */
+.slider-btn {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background: rgba(0, 0, 0, 0.6);
+  color: #fff;
+  border: none;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  cursor: pointer;
+  z-index: 10;
+}
+
+.slider-btn.left {
+  left: -10px;
+}
+
+.slider-btn.right {
+  right: -10px;
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+  .slider-card {
+    flex: 0 0 100%;
+  }
+
+  .slider-btn {
+    width: 36px;
+    height: 36px;
+  }
+}
+
+
+/* ================= PACKAGE ================= */
+.package-card {
+  border-radius: 12px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+}
+
+.package-image-double-room {
+  height: 300px;
+  background-image: url('../image/double-room.avif');
+  background-size: cover;
+  background-position: center;
+  border-radius: 12px;
+}
+
+.package-image-private-pool {
+  height: 300px;
+  background-image: url('../image/private-pool.jpg');
+  background-size: cover;
+  background-position: center;
+  border-radius: 12px;
+}
+
+.package-image-deluxe {
+  height: 300px;
+  background-image: url('../image/deluxe-double.jpg');
+  background-size: cover;
+  background-position: center;
+  border-radius: 12px;
+}
+
+/* ================= FOOTER ================= */
+.bg-dark {
+  background-color: #1c1c1c !important;
+}
+
+/* ========= Get In Touch ========= */
+/* CONTACT SECTION */
+.contact-section {
+  background-color: #1c1c1c;
+}
+
+.contact-subtitle {
+  font-size: 0.95rem;
+  color: #cccccc;
+  max-width: 520px;
+  margin: 0 auto;
+}
+
+.contact-info {
+  margin-top: 30px;
+}
+
+.contact-item {
+  padding: 22px 20px;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 12px;
+  transition: all 0.3s ease;
+}
+
+.contact-item:hover {
+  background: rgba(255, 255, 255, 0.04);
+  transform: translateY(-4px);
+}
+
+.contact-label {
+  display: block;
+  font-size: 0.75rem;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: #aaaaaa;
+  margin-bottom: 6px;
+}
+
+.contact-value {
+  font-size: 1.05rem;
+  font-weight: 500;
+  color: #f8f8f8;
+  margin: 0;
+}
+
+.contact-value a {
+  color: #f8f8f8;
+  text-decoration: none;
+}
+
+.contact-value a:hover {
+  text-decoration: underline;
+}
+
+/* CTA BUTTON */
+.contact-cta {
+  padding: 14px 48px;
+  font-size: 0.9rem;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  border-radius: 50px;
+  transition: all 0.3s ease;
+}
+
+.contact-cta:hover {
+  background-color: #ffffff;
+  color: #1c1c1c;
+}
+
+/* MOBILE */
+@media (max-width: 575px) {
+  .contact-item {
+    padding: 18px;
+  }
+}
