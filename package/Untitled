@@ -1,0 +1,21 @@
+<div class="mt-4">
+    <h5 class="fw-bold">Exclusive Villa Experience</h5>
+    <p>Fasilitas utama untuk Private Villa meliputi kolam renang pribadi seluas 20m², akses dapur lengkap, dan gazebo santai.</p>
+    
+    <div class="row mt-3">
+      <div class="col-md-6">
+        <ul class="list-unstyled">
+          <li>🏠 Luas Bangunan: 150m²</li>
+          <li>🏊 Private Pool</li>
+          <li>🛁 Bathtub Marmer</li>
+        </ul>
+      </div>
+      <div class="col-md-6">
+        <ul class="list-unstyled">
+          <li>🍳 Kitchen Set</li>
+          <li>🧺 Laundry Service</li>
+          <li>🥂 Welcome Drink</li>
+        </ul>
+      </div>
+    </div>
+  </div>
